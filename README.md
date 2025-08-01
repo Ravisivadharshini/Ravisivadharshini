@@ -6,4 +6,4 @@
 - 👯 I’m looking to collaborate on IT field
 - 😄 Pronouns: ...she
 - ⚡ Fun fact: ...draw
-  https://www.linkedin.com/in/ravi-sivadharshini-81396a377 
+-  https://www.linkedin.com/in/ravi-sivadharshini-81396a377 
